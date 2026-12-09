@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bible in a Year Audio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#EEF0EA;
+    --surface:#FFFFFF;
+    --ink:#1E2233;
+    --ink-soft:#5B5F72;
+    --ink-faint:#8C90A0;
+    --line:#DBDECF;
+    --accent:#AD8232;
+    --accent-deep:#2F6259;
+    --shadow: 0 1px 2px rgba(30,34,51,.06), 0 6px 20px rgba(30,34,51,.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#12151E;
+      --surface:#1B2029;
+      --ink:#ECEAE1;
+      --ink-soft:#A9AEC0;
+      --ink-faint:#767C90;
+      --line:#2B3140;
+      --accent:#D6AD5F;
+      --accent-deep:#7FBDAC;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 20px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Karla',system-ui,-apple-system,'Segoe UI',sans-serif;
+    padding:28px 16px 40px;
+    max-width:640px;
+    margin-inline:auto;
+    min-height:100vh;
+  }
+  h1{
+    font-family:'Fraunces',Georgia,serif;
+    font-weight:700;
+    font-size:1.7rem;
+    margin:0 0 10px;
+    text-wrap:balance;
+  }
+  p.intro{
+    color:var(--ink-soft);
+    line-height:1.55;
+    margin:0 0 28px;
+  }
+  .cards{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  a.card{
+    display:block;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px;
+    box-shadow:var(--shadow);
+    text-decoration:none;
+    color:var(--ink);
+  }
+  a.card:active{transform:translateY(1px);}
+  a.card .label{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:1.2rem;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+  }
+  a.card .label .arrow{color:var(--accent-deep);font-size:1.3rem;}
+  a.card .desc{
+    color:var(--ink-soft);
+    font-size:.9rem;
+    line-height:1.5;
+    margin-top:6px;
+  }
+  footer{
+    margin-top:36px;
+    padding-top:16px;
+    border-top:1px solid var(--line);
+    font-size:.78rem;
+    color:var(--ink-faint);
+    line-height:1.6;
+  }
+</style>
+</head>
+<body>
+  <h1>Bible in a Year Audio</h1>
+  <p class="intro">Listen to the whole Bible over a year, in whichever order you'd rather follow &mdash; mark chapters off as you go, and your place is saved right on your phone or computer. No sign-in, nothing to install.</p>
+
+  <div class="cards">
+    <a class="card" href="canonical.html">
+      <div class="label">Canonical Order <span class="arrow">&rarr;</span></div>
+      <div class="desc">The familiar order Bibles are bound in &mdash; Genesis through Revelation.</div>
+    </a>
+    <a class="card" href="chronological.html">
+      <div class="label">Chronological Order <span class="arrow">&rarr;</span></div>
+      <div class="desc">The same 1,189 chapters, arranged by the order things actually happened.</div>
+    </a>
+  </div>
+
+  <footer>
+    Audio narration: World English Bible, public domain, hosted by eBible.org. Your reading progress is saved only on this device, in this browser &mdash; it is never sent anywhere.
+  </footer>
+</body>
+</html>
